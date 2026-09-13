@@ -40,6 +40,7 @@ const factory = {
   getAllUsers,
   getUserById,
   deleteUserById,
+  updateUserById,
 };
 
 export default factory;

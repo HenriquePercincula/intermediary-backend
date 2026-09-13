@@ -15,7 +15,7 @@ app.use(cors());
 (async () => {
   try {
     associations.associations();
-    await sequelize.sync();
+    await sequelize.sync({ alter: true });
     app.listen(3000, () => {
       console.log("Servidor rodando na porta 3000");
     });
